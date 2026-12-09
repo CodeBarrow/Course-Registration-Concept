@@ -2,7 +2,7 @@ import type { Course} from "../data/data";
 
 
 interface CourseCardProps extends Course {
-  remainQuantity: number;
+  seats: number;
   handleAddToCheckout: (
     id: number,
     name: string,
@@ -32,7 +32,7 @@ export default function CourseCard({
       <p>Units: {units.toFixed(2)}</p>
       <p>Academic Group: {group}</p>
       <p>{description}</p>
-
+      <p>Seats remaining: {seats}</p>
       <br />
       <div>
         <button
