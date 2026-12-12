@@ -5,6 +5,10 @@ const CourseItemSchema = new mongoose.Schema({
         type: Number,
         required: true,
     },
+    code: {
+        type: String,
+        required: true,
+    },
     name: {
         type:String,
         required: true,
@@ -29,7 +33,6 @@ const CourseItemSchema = new mongoose.Schema({
     },
     group: {
         type:String,
-        enum:["Applied Science and Tech (Reg)"],
         required: true,
     },
     description: {
@@ -44,4 +47,4 @@ const CourseItemSchema = new mongoose.Schema({
 
 })
 
-export default mongoose.model("CourseItem",CourseItemSchema,"courseItems");
+export default mongoose.model("CourseItem",CourseItemSchema,"Course-Registration-Concept");

@@ -1,5 +1,6 @@
 export interface Course {
   id: number,
+    code: string
     name:string,
     level:number,
     campus:string,

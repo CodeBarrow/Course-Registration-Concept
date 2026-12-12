@@ -1,19 +1,17 @@
 import type { Course } from "../data/data";
-import type { CourseContainerProps, Seats} from "./CourseRegisterApp";
+import type { CourseContainerProps, Seats} from "./CourseRegisterApp.tsx";
 import CourseCard from "./CourseCard";
 
 export default function ItemsContainer({
   courses,
   seats,
   handleAddToCheckout,
-  handleDeleteItem,
-  handleEditItem,
 }: CourseContainerProps) {
   return (
-    <div className="ItemsContainer">
+    <div className="CourseContainer">
       {courses.map((course: Course) => {
         const itemQuantityObj: Seats = seats.find(
-          (indCourse) => indCourse.id === course.id,
+          (indCourse: Seats) => indCourse.id === course.id,
         ) || { id: -1, seats: 0};
         return (
           <CourseCard
@@ -21,8 +19,6 @@ export default function ItemsContainer({
             {...course}
             seats={itemQuantityObj.seats}
             handleAddToCheckout={handleAddToCheckout}
-            handleDeleteItem = {handleDeleteItem}
-            handleEditItem = {handleEditItem}
           />
         );
       })}

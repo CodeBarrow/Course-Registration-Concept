@@ -1,9 +1,8 @@
 import CheckoutCard from "./CheckoutCard";
-import type { CheckoutItem, CheckoutContainerProps } from "./CourseRegisterApp";
+import type { CheckoutItem, CheckoutContainerProps } from "./CourseRegisterApp.tsx";
 
 export default function CheckoutContainer({
   checkoutItems,
-  checkoutTotal,
   handleRemoveFromCheckout,
   handleEmptyCheckout,
 }: CheckoutContainerProps) {
@@ -23,7 +22,6 @@ export default function CheckoutContainer({
             <button onClick={() => handleEmptyCheckout()}>
               Empty Checkout
             </button>
-            <h2>Total: {checkoutTotal.toFixed(2)}$</h2>
           </div>
         )}
       </div>

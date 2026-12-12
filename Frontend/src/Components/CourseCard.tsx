@@ -5,15 +5,20 @@ interface CourseCardProps extends Course {
   seats: number;
   handleAddToCheckout: (
     id: number,
+    code: string,
     name: string,
+    level: number,
+    campus: string,
+    method: string,
+    units: number,
+    group: string,
     seats: number,
   ) => void;
-  handleDeleteItem: (id: number) => void;
-  handleEditItem: (id: number) => void;
 }
 
 export default function CourseCard({
   id,
+  code,
   name,
   level,
   campus,
@@ -22,9 +27,11 @@ export default function CourseCard({
   group,
   description,
   seats,
+  handleAddToCheckout
 }: CourseCardProps) {
   return (
-    <div className="ItemCard">
+    <div className="CourseCard">
+      <p>{code}</p>
       <h3>{name}</h3>
       <p>Campus: {campus}</p>
       <p>Method: {method}</p>
@@ -39,7 +46,13 @@ export default function CourseCard({
           onClick={() =>
             handleAddToCheckout(
               id,
+              code,
               name,
+              level,
+              campus,
+              method,
+              units,
+              group,
               seats
             )
           }
@@ -47,8 +60,6 @@ export default function CourseCard({
         >
           {seats > 0 ? `Add to Checkout` : `Out of Seats`}
         </button>
-        <button onClick={() => handleEditItem(id)}>Edit</button>
-        <button onClick={() => handleDeleteItem(id)}>Delete</button>
       </div>
     </div>
   );
