@@ -1,0 +1,62 @@
+[
+	{
+		"id": 0,
+		"code":"COMP2008",
+		"name": "Introduction to Game Programming",
+  		"level": 3,
+  		"campus": "Kingston",
+  		"method": "Online",
+  		"units": 3,
+  		"group": "Computer Programming & Analysis",
+  		"description": "An introduction to the art of game programming.",
+  		"seats": 32
+	},
+	{
+		"id": 1,
+		"code":"CARE10",
+		"name": "Career Strategies for Computing Professionals",
+  		"level": 3,
+  		"campus": "Kingston",
+  		"method": "In-Person",
+  		"units": 4,
+  		"group": "Computer Programming & Analysis",
+  		"description": "A Course to show budding computer professionals how to develop professionally.",
+  		"seats": 24
+	},
+	{
+		"id": 2,
+		"code":"COMP1011",
+		"name": "Advanced Databases",
+  		"level": 3,
+  		"campus": "Kingston",
+  		"method": "In-Person",
+  		"units": 3,
+  		"group": "Computer Programming & Analysis",
+  		"description": "A course to teach advanced database techniques.",
+  		"seats": 29
+	},
+	{
+		"id": 3,
+		"code":"COMP2019",
+		"name": "PHP Programming",
+  		"level": 3,
+  		"campus": "Kingston",
+  		"method": "Online",
+  		"units": 3,
+  		"group": "Computer Programming & Analysis",
+  		"description": "An introduction to PHP programming.",
+  		"seats": 22
+	},
+	{
+		"id": 4,
+		"code":"COMP2001",
+		"name": "Object Oriented Programming using C++",
+  		"level": 3,
+  		"campus": "Kingston",
+  		"method": "In-Person",
+  		"units": 3,
+  		"group": "Computer Programming & Analysis",
+  		"description": "An course to teach fundemental object oriented programming.",
+  		"seats": 32
+	}
+]

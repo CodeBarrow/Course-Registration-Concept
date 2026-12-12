@@ -114,23 +114,23 @@ export default function ThriftHappensApp() {
 
       if (exists) {
         return prevCheckout;
-      }
-
+      } 
+      
       return [
         ...prevCheckout,
         { id, code, name, level, campus, method, units, group, seats},
       ];
     });
     setSeats((prevItems) =>
-      prevItems.map((prev) =>
-        prev.id === id
-          ? {
-              ...prev,
-              remainQuantity: prev.seats - 1,
-            }
-          : { ...prev },
-      ),
-    );
+        prevItems.map((prev) =>
+          prev.id === id
+            ? {
+                ...prev,
+                seats: prev.seats - 1,
+              }
+            : { ...prev },
+          ),
+        );
   }
 
   function handleRemoveFromCheckout(id: number) {
@@ -140,17 +140,18 @@ export default function ThriftHappensApp() {
     setSeats((prevItems) => {
       return prevItems.map((item) =>
         item.id === id
-          ? { ...item, seats: originalProduct.seats }
+          ? { ...item, seats: originalProduct.seats}
           : { ...item },
       );
     });
+    
   }
 
   function handleEmptyCheckout() {
     setSeats(
       courses.map((prod) => ({
         id: prod.id,
-        seats: prod.seats + 1,
+        seats: prod.seats,
       })),
     );
     setCheckoutItems([]);
